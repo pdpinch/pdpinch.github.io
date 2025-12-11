@@ -1,0 +1,89 @@
+name: "Enrollment Code Request"
+description: "when someone has paid for certificates, ideally in bulk"
+title: "Enrollment Code Request - {{client_name_on_invoice}}"
+labels:
+  - "encrollment-code"
+body:
+  - type: markdown
+    attributes:
+      value: "### Please replace the italicized hint text in each field. Empty fields should be blanked."
+  - type: input
+    id: codes_needed_by
+    attributes:
+      label: "Codes needed by"
+      description: "Engineering would like at least 5 business days for regular requests"
+      placeholder: ""
+      required: true
+  - type: input
+    id: client_name_on_invoice
+    attributes:
+      label: "Client name on invoice"
+      description: "for example, ENSEA"
+      placeholder: ""
+      required: true
+  - type: input
+    id: term_and_year
+    attributes:
+      label: "Term and year"
+      description: "please use the form from course ids, e.g. 1T2025"
+      placeholder: ""
+      required: true
+  - type: input
+    id: contract_number
+    attributes:
+      label: "Contract number"
+      description: "an 8 digit code from the finance team. We cannot create B2B codes without this"
+      placeholder: ""
+      required: true
+  - type: input
+    id: client_price
+    attributes:
+      label: "Client Price"
+      description: "the price the client is paying, for accounting purposes"
+      placeholder: ""
+      required: false
+  - type: dropdown
+    id: coupon_code_group
+    attributes:
+      label: "Coupon_Code_Group"
+      description: "one of B2B, CS, JPAL, Lottery"
+      options:
+        - "B2B"
+        - "CS"
+        - "JPAL"
+        - "Lottery"
+      required: true
+  - type: input
+    id: learner_price
+    attributes:
+      label: "Learner Price"
+      description: "the price the learner pays. For enrollment codes, this should be 0"
+      placeholder: ""
+      required: true
+  - type: date
+    id: expiration_date
+    attributes:
+      label: "Expiration Date"
+      description: "typically one year in the future, but can be different"
+      required: false
+  - type: input
+    id: coupon_name
+    attributes:
+      label: "Coupon Name"
+      description: "combination of the preceding fields, for example, B2B_ENSEA_1T2025_98765432"
+      placeholder: ""
+      required: true
+  - type: number
+    id: total_number_of_codes
+    attributes:
+      label: "Total number of codes"
+      description: "at least 1"
+      min: 1
+      required: true
+  - type: input
+    id: deliver_to
+    attributes:
+      label: "Deliver To"
+      description: "the person who should be notified when the codes have been generated (email preferred)"
+      placeholder: ""
+      required: true
