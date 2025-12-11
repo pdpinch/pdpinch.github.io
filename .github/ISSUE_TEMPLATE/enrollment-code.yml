@@ -12,35 +12,30 @@ body:
     attributes:
       label: "Codes needed by"
       description: "Engineering would like at least 5 business days for regular requests"
-      placeholder: ""
       required: true
   - type: input
     id: client_name_on_invoice
     attributes:
       label: "Client name on invoice"
       description: "for example, ENSEA"
-      placeholder: ""
       required: true
   - type: input
     id: term_and_year
     attributes:
       label: "Term and year"
       description: "please use the form from course ids, e.g. 1T2025"
-      placeholder: ""
       required: true
   - type: input
     id: contract_number
     attributes:
       label: "Contract number"
       description: "an 8 digit code from the finance team. We cannot create B2B codes without this"
-      placeholder: ""
       required: true
   - type: input
     id: client_price
     attributes:
       label: "Client Price"
       description: "the price the client is paying, for accounting purposes"
-      placeholder: ""
       required: false
   - type: dropdown
     id: coupon_code_group
@@ -58,7 +53,6 @@ body:
     attributes:
       label: "Learner Price"
       description: "the price the learner pays. For enrollment codes, this should be 0"
-      placeholder: ""
       required: true
   - type: date
     id: expiration_date
@@ -71,7 +65,6 @@ body:
     attributes:
       label: "Coupon Name"
       description: "combination of the preceding fields, for example, B2B_ENSEA_1T2025_98765432"
-      placeholder: ""
       required: true
   - type: number
     id: total_number_of_codes
@@ -85,5 +78,4 @@ body:
     attributes:
       label: "Deliver To"
       description: "the person who should be notified when the codes have been generated (email preferred)"
-      placeholder: ""
       required: true
